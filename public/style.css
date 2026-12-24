@@ -1,0 +1,26 @@
+.navbar{
+    background-color:#0004;
+    padding:20px 20px;
+    display:flex;
+    gap: 25px;
+    align-items: center;
+    border-radius: 25px;
+}
+
+.nav-logo{
+    margin-right: auto;
+}
+
+.navbar a{
+    color:#000;
+    text-decoration: none;
+    font-weight:bold;
+    font-size: 20px;
+}
+
+.nav-logout{
+    background-color: red;
+    color:#fff !important;
+    padding: 10px;
+    border-radius: 10px;
+}
