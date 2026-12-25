@@ -12,6 +12,10 @@ app.get('/', (req, res) => {
   res.render("layouts/boilerplate.ejs");
 });
 
+app.get("/customers",(req,res) => {
+  res.send("Working");
+});
+
 app.listen(port, () => {
   console.log(`app listening on port ${port}`);
 });
