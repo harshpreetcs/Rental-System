@@ -1,3 +1,5 @@
+
+/* navbar styling */
 .navbar{
     background-color:#0004;
     padding:20px 20px;
@@ -9,6 +11,9 @@
 
 .nav-logo{
     margin-right: auto;
+    padding-left: 2%;
+    color : rgb(100, 100, 255) !important;
+    font-size: 30px !important;
 }
 
 .navbar a{
@@ -23,4 +28,21 @@
     color:#fff !important;
     padding: 10px;
     border-radius: 10px;
+}
+
+/* Customer Styling */
+
+.customer_table{
+    border:2px solid black ;
+    width : 95%;
+    margin-left : 2.5%; 
+}
+
+.customer_table th,td{
+    border:2px solid black ;
+    padding: 12px;
+}
+
+.customer_table th{
+    color : blue;
 }

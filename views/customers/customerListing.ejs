@@ -4,3 +4,24 @@
     <h3>All Customers</h3>
     <a href="">Add Customer</a>
 </section>
+
+<section>
+    <table class="customer_table">
+        <tr>
+            <th>Customer name</th>
+            <th>Phone number</th>
+            <th>Address</th>
+            <th>Registration</th>
+            <th>Loyalty</th>
+        </tr>
+    <% for(customer of result){%>
+        <tr>
+            <td><%=customer.customer_name %></td>
+            <td><%=customer.phone_number %></td>
+            <td><%=customer.address %></td>
+            <td><%=customer.created_at %></td>
+            <td><%=customer.loyalty %></td>
+        </tr>
+    <% } %>
+    </table>
+</section>
