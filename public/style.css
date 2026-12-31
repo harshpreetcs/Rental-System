@@ -32,6 +32,7 @@
 
 /* Customer Styling */
 
+/* Customer table */
 .customer_table{
     border:2px solid black ;
     width : 95%;
@@ -46,3 +47,7 @@
 .customer_table th{
     color : blue;
 }
+
+/* customer add button */
+
+
